@@ -147,8 +147,8 @@ This project simulates how enterprise organizations:
 **Ankit Kumar Tiwari**  
 Data Analytics & Visualization Specialist  
 
-🔗 LinkedIn: *(Add your LinkedIn profile link here)*  
-🔗 GitHub: https://github.com/ak6905636-netizen  
+🔗 LinkedIn: *www.linkedin.com/in/ankit-kumar-tiwari-1a37b0321*  
+🔗 GitHub: *https://github.com/ak6905636-netizen*  
 
 ---
 
